@@ -1,0 +1,4 @@
+/build*/
+*.jsonl
+*.sqlite3*
+__pycache__/
